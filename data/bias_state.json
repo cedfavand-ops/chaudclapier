@@ -1,63 +1,28 @@
 {
   "offset_profile": {
     "0": -3.43,
-    "1": -4.79,
+    "1": -4.72,
     "2": -5.69,
     "3": -6.57,
-    "4": -7.43,
-    "5": -8.21,
-    "6": -9.03,
-    "7": -10.04,
-    "8": -9.4,
-    "9": -11.49,
-    "10": -12.14,
-    "11": -12.18,
-    "12": -12.09,
+    "4": -7.42,
+    "5": -8.22,
+    "6": -9.06,
+    "7": -9.79,
+    "8": -9.81,
+    "9": -11.27,
+    "10": -12.05,
+    "11": -12.16,
+    "12": -12.08,
     "13": -11.92,
-    "14": -11.75,
-    "15": -11.79,
+    "14": -11.78,
+    "15": -11.85,
     "16": -12.25
   },
   "alpha": 0.25,
-  "last_processed_night": "2026-12-15",
-  "last_night_error_c": -7.27,
-  "last_night_samples": 7,
+  "last_processed_night": "2026-12-16",
+  "last_night_error_c": null,
+  "last_night_samples": 0,
   "history": [
-    {
-      "night": "2026-09-10",
-      "buckets_learned": [
-        {
-          "bucket": 5,
-          "error_c": -1.5,
-          "offset_after": -7.06
-        },
-        {
-          "bucket": 6,
-          "error_c": -6.4,
-          "offset_after": -8.56
-        },
-        {
-          "bucket": 7,
-          "error_c": -7.4,
-          "offset_after": -8.99
-        },
-        {
-          "bucket": 8,
-          "error_c": -8.7,
-          "offset_after": -9.43
-        },
-        {
-          "bucket": 9,
-          "error_c": -8.2,
-          "offset_after": -9.39
-        },
-        {
-          "bucket": 10,
-          "error_c": -8.2,
-          "offset_after": -9.44
-        }
-      ]
-    },
     {
       "night": "2026-09-11",
       "buckets_learned": [
@@ -2857,6 +2822,10 @@
           "offset_after": -8.6
         }
       ]
+    },
+    {
+      "night": "2026-12-16",
+      "buckets_learned": []
     }
   ]
 }
