@@ -1,78 +1,28 @@
 {
   "offset_profile": {
     "0": -3.43,
-    "1": -4.59,
-    "2": -5.62,
-    "3": -6.54,
-    "4": -7.4,
-    "5": -8.21,
-    "6": -8.97,
+    "1": -4.57,
+    "2": -5.6,
+    "3": -6.53,
+    "4": -7.39,
+    "5": -8.2,
+    "6": -8.95,
     "7": -9.62,
-    "8": -10.26,
-    "9": -11.06,
-    "10": -11.72,
-    "11": -12.01,
-    "12": -11.97,
-    "13": -11.41,
-    "14": -10.5,
-    "15": -10.85,
+    "8": -10.28,
+    "9": -11.04,
+    "10": -11.66,
+    "11": -11.96,
+    "12": -11.89,
+    "13": -11.36,
+    "14": -10.69,
+    "15": -10.64,
     "16": -9.79
   },
   "alpha": 0.25,
-  "last_processed_night": "2026-12-20",
+  "last_processed_night": "2026-12-21",
   "last_night_error_c": null,
   "last_night_samples": 0,
   "history": [
-    {
-      "night": "2026-09-15",
-      "buckets_learned": [
-        {
-          "bucket": 0,
-          "error_c": 0.1,
-          "offset_after": -0.49
-        },
-        {
-          "bucket": 1,
-          "error_c": -5.3,
-          "offset_after": -4.21
-        },
-        {
-          "bucket": 6,
-          "error_c": -6.8,
-          "offset_after": -10.06
-        },
-        {
-          "bucket": 8,
-          "error_c": -6.1,
-          "offset_after": -10.55
-        },
-        {
-          "bucket": 9,
-          "error_c": -10.3,
-          "offset_after": -11.35
-        },
-        {
-          "bucket": 10,
-          "error_c": -12.3,
-          "offset_after": -11.8
-        },
-        {
-          "bucket": 11,
-          "error_c": -13.2,
-          "offset_after": -12.5
-        },
-        {
-          "bucket": 12,
-          "error_c": -12.8,
-          "offset_after": -12.19
-        },
-        {
-          "bucket": 13,
-          "error_c": -12.3,
-          "offset_after": -12.14
-        }
-      ]
-    },
     {
       "night": "2026-09-16",
       "buckets_learned": [
@@ -2572,6 +2522,10 @@
     },
     {
       "night": "2026-12-20",
+      "buckets_learned": []
+    },
+    {
+      "night": "2026-12-21",
       "buckets_learned": []
     }
   ]
