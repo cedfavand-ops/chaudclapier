@@ -1,93 +1,28 @@
 {
   "offset_profile": {
     "0": -3.43,
-    "1": -4.55,
-    "2": -5.58,
-    "3": -6.52,
-    "4": -7.38,
-    "5": -8.19,
-    "6": -8.94,
+    "1": -4.54,
+    "2": -5.57,
+    "3": -6.51,
+    "4": -7.37,
+    "5": -8.18,
+    "6": -8.93,
     "7": -9.62,
-    "8": -10.29,
-    "9": -11.02,
-    "10": -11.61,
-    "11": -11.9,
-    "12": -11.82,
-    "13": -11.34,
-    "14": -10.78,
-    "15": -10.52,
+    "8": -10.3,
+    "9": -11.0,
+    "10": -11.56,
+    "11": -11.84,
+    "12": -11.76,
+    "13": -11.33,
+    "14": -10.82,
+    "15": -10.45,
     "16": -9.79
   },
   "alpha": 0.25,
-  "last_processed_night": "2026-12-22",
+  "last_processed_night": "2026-12-23",
   "last_night_error_c": null,
   "last_night_samples": 0,
   "history": [
-    {
-      "night": "2026-09-17",
-      "buckets_learned": [
-        {
-          "bucket": 0,
-          "error_c": -0.1,
-          "offset_after": -0.39
-        },
-        {
-          "bucket": 1,
-          "error_c": 0.5,
-          "offset_after": -2.89
-        },
-        {
-          "bucket": 2,
-          "error_c": -6.7,
-          "offset_after": -6.71
-        },
-        {
-          "bucket": 3,
-          "error_c": -9.0,
-          "offset_after": -9.15
-        },
-        {
-          "bucket": 4,
-          "error_c": -9.7,
-          "offset_after": -9.83
-        },
-        {
-          "bucket": 5,
-          "error_c": -10.0,
-          "offset_after": -10.14
-        },
-        {
-          "bucket": 6,
-          "error_c": -10.8,
-          "offset_after": -10.45
-        },
-        {
-          "bucket": 7,
-          "error_c": -12.0,
-          "offset_after": -11.42
-        },
-        {
-          "bucket": 8,
-          "error_c": -11.7,
-          "offset_after": -11.05
-        },
-        {
-          "bucket": 10,
-          "error_c": -12.2,
-          "offset_after": -10.89
-        },
-        {
-          "bucket": 11,
-          "error_c": -10.6,
-          "offset_after": -10.96
-        },
-        {
-          "bucket": 12,
-          "error_c": -10.0,
-          "offset_after": -11.12
-        }
-      ]
-    },
     {
       "night": "2026-09-18",
       "buckets_learned": [
@@ -2505,6 +2440,10 @@
     },
     {
       "night": "2026-12-22",
+      "buckets_learned": []
+    },
+    {
+      "night": "2026-12-23",
       "buckets_learned": []
     }
   ]
